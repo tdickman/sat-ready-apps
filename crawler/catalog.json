@@ -1,32 +1,31 @@
 {
   "meta": {
-    "generated_at": "2026-08-16T03:11:29Z",
+    "generated_at": "2026-12-20T02:30:21Z",
     "total_apps": 22,
     "new_additions": 0,
     "new_packages": [],
     "total_scanned": 298,
     "summary": {
       "total_processed": 298,
-      "scanned_this_run": 2,
-      "scan_skipped": 296,
+      "scanned_this_run": 18,
+      "scan_skipped": 234,
       "downloaded": 0,
       "satellite_optimized_found": 0,
-      "errors": 2,
-      "packages_not_found": 0,
-      "total_failures": 2,
-      "cached_skipped": 0,
-      "seed_validation_rejected": 0
+      "errors": 13,
+      "packages_not_found": 46,
+      "total_failures": 59,
+      "cached_skipped": 5,
+      "seed_validation_rejected": 46
     }
   },
   "apps": [
     {
       "package_name": "com.whatsapp",
       "app_name": "WhatsApp",
-      "first_verified_at": "2026-07-30T22:53:01.617447+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/Y29tLndoYXRzYXBwX2ljb25fMTc4MDA2NDM0MV8wNzg/icon.png?w=256&fakeurl=1",
       "category": "communication",
-      "last_verified": "2026-07-30",
-      "last_scanned": "2026-07-30T22:53:01.617447+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:19:38.196468+00:00",
       "downloaded": false,
       "error": null,
       "satellite_optimized": true,
@@ -34,16 +33,16 @@
       "cached": true,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.whatsapp",
       "fdroid_url": null,
+      "first_verified_at": "2026-07-30T22:53:01.617447+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.facebook.orca",
       "app_name": "Messenger",
-      "first_verified_at": "2026-07-30T22:52:58.079633+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/Y29tLmZhY2Vib29rLm9yY2FfaWNvbl8xNzgwNDQ4NjYwXzAyOQ/icon.png?w=256&fakeurl=1",
       "category": "communication",
-      "last_verified": "2026-07-30",
-      "last_scanned": "2026-07-30T22:52:58.079633+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:19:38.201021+00:00",
       "downloaded": false,
       "error": null,
       "satellite_optimized": true,
@@ -51,16 +50,16 @@
       "cached": true,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.facebook.orca",
       "fdroid_url": null,
+      "first_verified_at": "2026-07-30T22:52:58.079633+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.twitter.android",
-      "app_name": "X Beta",
-      "first_verified_at": "2026-07-30T22:52:58.844584+00:00",
+      "app_name": "X",
       "icon_url": "https://image.winudf.com/v2/image1/Y29tLnR3aXR0ZXIuYW5kcm9pZF9pY29uX2lkXzE3Nzg2MDA5ODJfMDUz/icon.png?w=256&fakeurl=1",
       "category": "communication",
-      "last_verified": "2026-07-30",
-      "last_scanned": "2026-07-30T22:52:58.844584+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:19:39.035755+00:00",
       "downloaded": false,
       "error": null,
       "satellite_optimized": true,
@@ -68,16 +67,16 @@
       "cached": true,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.twitter.android",
       "fdroid_url": null,
+      "first_verified_at": "2026-07-30T22:52:58.844584+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.discord",
       "app_name": "Discord",
-      "first_verified_at": "2026-07-30T22:52:58.505934+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/Y29tLmRpc2NvcmRfaWNvbl8xNzgxNjM3MzQ0XzA1Ng/icon.png?w=256&fakeurl=1",
       "category": "communication",
-      "last_verified": "2026-07-30",
-      "last_scanned": "2026-07-30T22:52:58.505934+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:19:38.645932+00:00",
       "downloaded": false,
       "error": null,
       "satellite_optimized": true,
@@ -85,16 +84,16 @@
       "cached": true,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.discord",
       "fdroid_url": null,
+      "first_verified_at": "2026-07-30T22:52:58.505934+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.google.android.apps.messaging",
       "app_name": "Messages",
-      "first_verified_at": "2026-07-30T22:52:58.053094+00:00",
-      "icon_url": "https://image.winudf.com/v2/image1/Y29tLmdvb2dsZS5hbmRyb2lkLmFwcHMubWVzc2FnaW5nX2ljb25fMTc4MTU0NTgyNl8wMjA/icon.png?w=256&fakeurl=1",
+      "icon_url": "https://image.winudf.com/v2/image1/Y29tLmdvb2dsZS5hbmRyb2lkLmFwcHMubWVzc2FnaW5nX2ljb25fMTc5MzY4MTkzNV8wOTg/icon.png?w=256&fakeurl=1",
       "category": "communication",
-      "last_verified": "2026-07-30",
-      "last_scanned": "2026-07-30T22:52:58.053094+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:19:38.788087+00:00",
       "downloaded": false,
       "error": null,
       "satellite_optimized": true,
@@ -102,50 +101,50 @@
       "cached": true,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.messaging",
       "fdroid_url": null,
+      "first_verified_at": "2026-07-30T22:52:58.053094+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.viber.voip",
       "app_name": "Viber",
-      "first_verified_at": "2026-07-30T22:52:59.312115+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/Y29tLnZpYmVyLnZvaXBfaWNvbl8xNzgyODIxNzg2XzAxMg/icon.png?w=256&fakeurl=1",
       "category": "communication",
-      "last_verified": "2026-07-30",
-      "last_scanned": "2026-07-30T22:52:59.312115+00:00",
-      "downloaded": false,
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:19:52.126291+00:00",
+      "downloaded": true,
       "error": null,
       "satellite_optimized": true,
       "status": "positive",
-      "cached": true,
+      "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.viber.voip",
       "fdroid_url": null,
+      "first_verified_at": "2026-07-30T22:52:59.312115+00:00",
       "new_addition": false
     },
     {
       "package_name": "org.thoughtcrime.securesms",
       "app_name": "Signal",
-      "first_verified_at": "2026-07-30T22:53:00.466840+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/b3JnLnRob3VnaHRjcmltZS5zZWN1cmVzbXNfaWNvbl8xNzgwOTU4MTI0XzAwNw/icon.png?w=256&fakeurl=1",
       "category": "communication",
-      "last_verified": "2026-07-30",
-      "last_scanned": "2026-07-30T22:53:00.466840+00:00",
-      "downloaded": false,
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:19:54.162922+00:00",
+      "downloaded": true,
       "error": null,
       "satellite_optimized": true,
       "status": "positive",
-      "cached": true,
+      "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms",
       "fdroid_url": null,
+      "first_verified_at": "2026-07-30T22:53:00.466840+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.google.android.calendar",
       "app_name": "Calendar",
-      "first_verified_at": "2026-07-30T23:07:06.798047+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/Y29tLmdvb2dsZS5hbmRyb2lkLmNhbGVuZGFyX2ljb25fMTc4MDk1ODQ3MV8wMDc/icon.png?w=256&fakeurl=1",
       "category": "productivity",
-      "last_verified": "2026-07-30",
-      "last_scanned": "2026-07-30T23:07:06.798047+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:20:17.534198+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -153,16 +152,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.google.android.calendar",
       "fdroid_url": null,
+      "first_verified_at": "2026-07-30T23:07:06.798047+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.google.android.apps.maps",
       "app_name": "Maps",
-      "first_verified_at": "2026-07-31T01:24:21.039707+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/Y29tLmdvb2dsZS5hbmRyb2lkLmFwcHMubWFwc19pY29uXzE3ODA5Mjc5MjVfMDM3/icon.png?w=256&fakeurl=1",
       "category": "maps",
-      "last_verified": "2026-07-31",
-      "last_scanned": "2026-07-31T01:24:21.039707+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:21:54.089296+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -170,16 +169,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.maps",
       "fdroid_url": null,
+      "first_verified_at": "2026-07-31T01:24:21.039707+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.accuweather.android",
       "app_name": "AccuWeather",
-      "first_verified_at": "2026-07-31T02:50:55.910977+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/Y29tLmFjY3V3ZWF0aGVyLmFuZHJvaWRfaWNvbl8xNzgxMDU3MTA2XzA2MQ/icon.png?w=256&fakeurl=1",
       "category": "weather",
-      "last_verified": "2026-07-31",
-      "last_scanned": "2026-07-31T02:50:55.910977+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:23:14.183284+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -187,16 +186,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.accuweather.android",
       "fdroid_url": null,
+      "first_verified_at": "2026-07-31T02:50:55.910977+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.google.android.apps.adm",
       "app_name": "Find Hub",
-      "first_verified_at": "2026-08-08T17:25:08.997175+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/Y29tLmdvb2dsZS5hbmRyb2lkLmFwcHMuYWRtX2ljb25fMTc4MDkzMTU4NV8wMDE/icon.png?w=256&fakeurl=1",
       "category": "maps",
-      "last_verified": "2026-08-08",
-      "last_scanned": "2026-08-08T17:25:08.997175+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:27:55.890639+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -204,16 +203,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.adm",
       "fdroid_url": null,
+      "first_verified_at": "2026-08-08T17:25:08.997175+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.tmobile.tuesdays",
       "app_name": "T-Life",
-      "first_verified_at": "2026-08-08T17:40:40.383254+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/Y29tLnRtb2JpbGUudHVlc2RheXNfaWNvbl8xNzgwOTY1MjM3XzA3MA/icon.png?w=256&fakeurl=1",
       "category": "shopping",
-      "last_verified": "2026-08-08",
-      "last_scanned": "2026-08-08T17:40:40.383254+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:28:05.463647+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -221,16 +220,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.tmobile.tuesdays",
       "fdroid_url": null,
+      "first_verified_at": "2026-08-08T17:40:40.383254+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.caltopo.android",
       "app_name": "CalTopo",
-      "first_verified_at": "2026-08-08T17:24:50.547820+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/Y29tLmNhbHRvcG8uYW5kcm9pZF9pY29uXzE3ODExNDQxNTNfMDUz/icon.png?w=256&fakeurl=1",
       "category": "maps",
-      "last_verified": "2026-08-08",
-      "last_scanned": "2026-08-08T17:24:50.547820+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:28:03.580379+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -238,16 +237,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.caltopo.android",
       "fdroid_url": null,
+      "first_verified_at": "2026-08-08T17:24:50.547820+00:00",
       "new_addition": false
     },
     {
       "package_name": "onxmaps.backcountry",
       "app_name": "onX Backcountry",
-      "first_verified_at": "2026-08-08T17:28:01.080213+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/b254bWFwcy5iYWNrY291bnRyeV9pY29uXzE3ODEzOTIwNDdfMDc3/icon.png?w=256&fakeurl=1",
       "category": "maps",
-      "last_verified": "2026-08-08",
-      "last_scanned": "2026-08-08T17:28:01.080213+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:28:18.932374+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -255,16 +254,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=onxmaps.backcountry",
       "fdroid_url": null,
+      "first_verified_at": "2026-08-08T17:28:01.080213+00:00",
       "new_addition": false
     },
     {
       "package_name": "onxmaps.hunt",
       "app_name": "onX Hunt",
-      "first_verified_at": "2026-08-08T17:28:24.451642+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/b254bWFwcy5odW50X2ljb25fMTc4MDUxMjUyMV8wMjE/icon.png?w=256&fakeurl=1",
       "category": "maps",
-      "last_verified": "2026-08-08",
-      "last_scanned": "2026-08-08T17:28:24.451642+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:28:17.488131+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -272,16 +271,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=onxmaps.hunt",
       "fdroid_url": null,
+      "first_verified_at": "2026-08-08T17:28:24.451642+00:00",
       "new_addition": false
     },
     {
       "package_name": "onxmaps.offroad",
       "app_name": "onX Offroad",
-      "first_verified_at": "2026-08-08T17:32:11.271729+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/b254bWFwcy5vZmZyb2FkX2ljb25fMTc4MDc0NjEwNV8wMjc/icon.png?w=256&fakeurl=1",
       "category": "maps",
-      "last_verified": "2026-08-08",
-      "last_scanned": "2026-08-08T17:32:11.271729+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:28:11.971473+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -289,16 +288,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=onxmaps.offroad",
       "fdroid_url": null,
+      "first_verified_at": "2026-08-08T17:32:11.271729+00:00",
       "new_addition": false
     },
     {
       "package_name": "onxmaps.fish",
       "app_name": "onX Fish",
-      "first_verified_at": "2026-08-08T17:30:40.906592+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/b254bWFwcy5maXNoX2ljb25fMTc3NDgzMjkyOF8wMjc/icon.png?w=256&fakeurl=1",
       "category": "maps",
-      "last_verified": "2026-08-08",
-      "last_scanned": "2026-08-08T17:30:40.906592+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:28:51.764568+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -306,16 +305,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=onxmaps.fish",
       "fdroid_url": null,
+      "first_verified_at": "2026-08-08T17:30:40.906592+00:00",
       "new_addition": false
     },
     {
       "package_name": "co.switchapp",
       "app_name": "Dialpad",
-      "first_verified_at": "2026-08-08T17:32:50.984361+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/Y28uc3dpdGNoYXBwX2ljb25fMTc4MTM4NjQ5OF8wNjA/icon.png?w=256&fakeurl=1",
       "category": "communication",
-      "last_verified": "2026-08-08",
-      "last_scanned": "2026-08-08T17:32:50.984361+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:28:30.086879+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -323,16 +322,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=co.switchapp",
       "fdroid_url": null,
+      "first_verified_at": "2026-08-08T17:32:50.984361+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.sprint.sdcplus",
       "app_name": "TDC",
-      "first_verified_at": "2026-08-08T17:34:42.695115+00:00",
-      "icon_url": "https://image.winudf.com/v2/image1/Y29tLnNwcmludC5zZGNwbHVzX2ljb25fMTYzMzU1MzM1NV8wNDI/icon.png?w=256&fakeurl=1",
+      "icon_url": "https://image.winudf.com/v2/image1/Y29tLnNwcmludC5zZGNwbHVzX2ljb25fMTc4OTAwMzc0MV8wNTQ/icon.png?w=256&fakeurl=1",
       "category": "communication",
-      "last_verified": "2026-08-08",
-      "last_scanned": "2026-08-08T17:34:42.695115+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:28:26.653691+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -340,16 +339,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.sprint.sdcplus",
       "fdroid_url": null,
+      "first_verified_at": "2026-08-08T17:34:42.695115+00:00",
       "new_addition": false
     },
     {
       "package_name": "ai.x.grok",
       "app_name": "Grok",
-      "first_verified_at": "2026-08-08T17:36:23.080478+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/YWkueC5ncm9rX2ljb25fZW4tVVNfMTc4MDkyNzMzNF8wODA/icon.png?w=256&fakeurl=1",
       "category": "productivity",
-      "last_verified": "2026-08-08",
-      "last_scanned": "2026-08-08T17:36:23.080478+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:28:27.641638+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -357,16 +356,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=ai.x.grok",
       "fdroid_url": null,
+      "first_verified_at": "2026-08-08T17:36:23.080478+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.samsung.android.app.find",
       "app_name": "Samsung Find",
-      "first_verified_at": "2026-08-08T17:33:45.626932+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/Y29tLnNhbXN1bmcuYW5kcm9pZC5hcHAuZmluZF9pY29uXzE3ODMzMTIzMTRfMDI2/icon.png?w=256&fakeurl=1",
       "category": "maps",
-      "last_verified": "2026-08-08",
-      "last_scanned": "2026-08-08T17:33:45.626932+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:28:38.237262+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -374,16 +373,16 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.samsung.android.app.find",
       "fdroid_url": null,
+      "first_verified_at": "2026-08-08T17:33:45.626932+00:00",
       "new_addition": false
     },
     {
       "package_name": "com.sec.android.app.shealth",
       "app_name": "Samsung Health",
-      "first_verified_at": "2026-08-08T17:37:47.465120+00:00",
       "icon_url": "https://image.winudf.com/v2/image1/Y29tLnNlYy5hbmRyb2lkLmFwcC5zaGVhbHRoX2ljb25fMTc3NTgwNDExNV8wNTM/icon.png?w=256&fakeurl=1",
       "category": "health",
-      "last_verified": "2026-08-08",
-      "last_scanned": "2026-08-08T17:37:47.465120+00:00",
+      "last_verified": "2026-12-20",
+      "last_scanned": "2026-12-20T02:28:56.871370+00:00",
       "downloaded": true,
       "error": null,
       "satellite_optimized": true,
@@ -391,6 +390,7 @@
       "cached": false,
       "play_store_url": "https://play.google.com/store/apps/details?id=com.sec.android.app.shealth",
       "fdroid_url": null,
+      "first_verified_at": "2026-08-08T17:37:47.465120+00:00",
       "new_addition": false
     }
   ],
@@ -400,7 +400,7 @@
       "category": "productivity",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-08-08T17:36:23.080478+00:00",
+      "last_scanned": "2026-12-20T02:28:27.641638+00:00",
       "first_verified_at": "2026-08-08T17:36:23.080478+00:00"
     },
     "co.switchapp": {
@@ -408,7 +408,7 @@
       "category": "communication",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-08-08T17:32:50.984361+00:00",
+      "last_scanned": "2026-12-20T02:28:30.086879+00:00",
       "first_verified_at": "2026-08-08T17:32:50.984361+00:00"
     },
     "com.accuweather.android": {
@@ -416,7 +416,7 @@
       "category": "weather",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-07-31T02:50:55.910977+00:00",
+      "last_scanned": "2026-12-20T02:23:14.183284+00:00",
       "first_verified_at": "2026-07-31T02:50:55.910977+00:00"
     },
     "com.activision.callofduty.shooter": {
@@ -424,35 +424,37 @@
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:14:35.197568+00:00"
+      "last_scanned": "2026-12-20T02:30:20.181721+00:00"
     },
     "com.adobe.lrmobile": {
       "package_name": "com.adobe.lrmobile",
       "category": "photography",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:03:55.257545+00:00"
+      "last_scanned": "2026-07-31T03:03:55.257545+00:00",
+      "last_error": "download_failed"
     },
     "com.adobe.psmobile": {
       "package_name": "com.adobe.psmobile",
       "category": "photography",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:00:13.326059+00:00"
+      "last_scanned": "2026-12-20T02:23:30.267438+00:00"
     },
     "com.adobe.reader": {
       "package_name": "com.adobe.reader",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:43:11.483840+00:00"
+      "last_scanned": "2026-07-30T23:43:11.483840+00:00",
+      "last_error": "download_failed"
     },
     "com.alibaba.aliexpresshd": {
       "package_name": "com.alibaba.aliexpresshd",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:22:35.566474+00:00"
+      "last_scanned": "2026-12-20T02:21:19.474251+00:00"
     },
     "com.alltrails.alltrails": {
       "package_name": "com.alltrails.alltrails",
@@ -467,189 +469,199 @@
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:27:47.440875+00:00"
+      "last_scanned": "2026-12-20T02:20:31.184336+00:00"
     },
     "com.amaze.filemanager": {
       "package_name": "com.amaze.filemanager",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:48:50.416238+00:00"
+      "last_scanned": "2026-12-20T02:23:10.740094+00:00"
     },
     "com.amazon.kindle": {
       "package_name": "com.amazon.kindle",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:03:54.969377+00:00"
+      "last_scanned": "2026-12-20T02:21:13.559004+00:00"
     },
     "com.amazon.windowshop": {
       "package_name": "com.amazon.windowshop",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:04:46.276870+00:00"
+      "last_scanned": "2026-07-31T00:04:46.276870+00:00",
+      "last_error": "package_not_found"
     },
     "com.android.calendar": {
       "package_name": "com.android.calendar",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:33:38.130802+00:00"
+      "last_scanned": "2026-07-31T02:33:38.130802+00:00",
+      "last_error": "package_not_found"
     },
     "com.android.chrome": {
       "package_name": "com.android.chrome",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:11:46.843714+00:00"
+      "last_scanned": "2026-12-20T02:20:17.115072+00:00"
     },
     "com.android.contacts": {
       "package_name": "com.android.contacts",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:01.619258+00:00"
+      "last_scanned": "2026-07-30T22:53:01.619258+00:00",
+      "last_error": "package_not_found"
     },
     "com.android.deskclock": {
       "package_name": "com.android.deskclock",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:33:45.594106+00:00"
+      "last_scanned": "2026-07-31T02:33:45.594106+00:00",
+      "last_error": "package_not_found"
     },
     "com.android.mms": {
       "package_name": "com.android.mms",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:02.525435+00:00"
+      "last_scanned": "2026-07-30T22:53:02.525435+00:00",
+      "last_error": "package_not_found"
     },
     "com.android.quicksearchbox": {
       "package_name": "com.android.quicksearchbox",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:33:50.630425+00:00"
+      "last_scanned": "2026-07-31T02:33:50.630425+00:00",
+      "last_error": "package_not_found"
     },
     "com.android.soundrecorder": {
       "package_name": "com.android.soundrecorder",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:33:59.032628+00:00"
+      "last_scanned": "2026-07-31T02:33:59.032628+00:00",
+      "last_error": "package_not_found"
     },
     "com.android.stk": {
       "package_name": "com.android.stk",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:33:58.239803+00:00"
+      "last_scanned": "2026-07-31T02:33:58.239803+00:00",
+      "last_error": "package_not_found"
     },
     "com.android.vending": {
       "package_name": "com.android.vending",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:34:34.024715+00:00"
+      "last_scanned": "2026-07-31T02:34:34.024715+00:00",
+      "last_error": "package_not_found"
     },
     "com.anydo": {
       "package_name": "com.anydo",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:28:43.117988+00:00"
+      "last_scanned": "2026-12-20T02:20:40.837822+00:00"
     },
     "com.apple.android.music": {
       "package_name": "com.apple.android.music",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:52:56.589822+00:00"
+      "last_scanned": "2026-12-20T02:21:00.392564+00:00"
     },
     "com.asana.app": {
       "package_name": "com.asana.app",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:32:03.894809+00:00"
+      "last_scanned": "2026-12-20T02:20:44.454900+00:00"
     },
     "com.att.mobile.android.vvm": {
       "package_name": "com.att.mobile.android.vvm",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:01.618301+00:00"
+      "last_scanned": "2026-12-20T02:19:57.309915+00:00"
     },
     "com.audible.application": {
       "package_name": "com.audible.application",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:05:13.962378+00:00"
+      "last_scanned": "2026-12-20T02:21:13.298180+00:00"
     },
     "com.aurora.store": {
       "package_name": "com.aurora.store",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:47:00.996597+00:00"
+      "last_scanned": "2026-07-31T02:47:00.996597+00:00",
+      "last_error": "package_not_found"
     },
     "com.bethsoft.falloutshelter": {
       "package_name": "com.bethsoft.falloutshelter",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:21:46.680565+00:00"
+      "last_scanned": "2026-12-20T02:27:46.551226+00:00"
     },
     "com.binance.dev": {
       "package_name": "com.binance.dev",
       "category": "finance",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:56:43.701031+00:00"
+      "last_scanned": "2026-12-20T02:22:22.844956+00:00"
     },
     "com.box.android": {
       "package_name": "com.box.android",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:31:47.329347+00:00"
+      "last_scanned": "2026-12-20T02:20:59.330513+00:00"
     },
     "com.brave.browser": {
       "package_name": "com.brave.browser",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:46:40.821677+00:00"
+      "last_scanned": "2026-12-20T02:23:07.265580+00:00"
     },
     "com.bumble.app": {
       "package_name": "com.bumble.app",
       "category": "dating",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:06:30.017744+00:00"
+      "last_scanned": "2026-12-20T02:23:36.906861+00:00"
     },
     "com.buzzfeed.android": {
       "package_name": "com.buzzfeed.android",
       "category": "news",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:51:32.188895+00:00"
+      "last_scanned": "2026-12-20T02:23:19.928155+00:00"
     },
     "com.calm.android": {
       "package_name": "com.calm.android",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:29:59.100218+00:00"
+      "last_scanned": "2026-12-20T02:22:37.464853+00:00"
     },
     "com.caltopo.android": {
       "package_name": "com.caltopo.android",
       "category": "maps",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-08-08T17:24:50.547820+00:00",
+      "last_scanned": "2026-12-20T02:28:03.580379+00:00",
       "first_verified_at": "2026-08-08T17:24:50.547820+00:00"
     },
     "com.chase.sig.android": {
@@ -657,63 +669,66 @@
       "category": "finance",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:14:47.670728+00:00"
+      "last_scanned": "2026-12-20T02:22:11.184426+00:00"
     },
     "com.cisco.webex.meetings": {
       "package_name": "com.cisco.webex.meetings",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:01.367385+00:00"
+      "last_scanned": "2026-07-30T22:53:01.367385+00:00",
+      "last_error": "package_not_found"
     },
     "com.clue.android": {
       "package_name": "com.clue.android",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:31:08.960537+00:00"
+      "last_scanned": "2026-12-20T02:22:37.446387+00:00"
     },
     "com.coinbase.android": {
       "package_name": "com.coinbase.android",
       "category": "finance",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:02:26.652715+00:00"
+      "last_scanned": "2026-12-20T02:22:20.868113+00:00"
     },
     "com.crunchyroll.crunchyroid": {
       "package_name": "com.crunchyroll.crunchyroid",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:03:31.241576+00:00"
+      "last_scanned": "2026-07-31T00:03:31.241576+00:00",
+      "last_error": "download_failed"
     },
     "com.cyberlink.youperfect": {
       "package_name": "com.cyberlink.youperfect",
       "category": "photography",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:00:08.005824+00:00"
+      "last_scanned": "2026-12-20T02:23:31.101525+00:00"
     },
     "com.delta.mobile.android": {
       "package_name": "com.delta.mobile.android",
       "category": "travel",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:09:54.623103+00:00"
+      "last_scanned": "2026-07-31T03:09:54.623103+00:00",
+      "last_error": "download_failed"
     },
     "com.didiglobal.passenger": {
       "package_name": "com.didiglobal.passenger",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:33:24.550136+00:00"
+      "last_scanned": "2026-12-20T02:21:30.549010+00:00"
     },
     "com.discord": {
       "package_name": "com.discord",
       "category": "communication",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-07-30T22:52:58.505934+00:00",
+      "last_scanned": "2026-12-20T02:19:38.645932+00:00",
       "first_verified_at": "2026-07-30T22:52:58.505934+00:00"
     },
     "com.disney.disneyplus": {
@@ -721,133 +736,138 @@
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:47:39.068217+00:00"
+      "last_scanned": "2026-12-20T02:20:56.726257+00:00"
     },
     "com.droid27.transparentclockweather": {
       "package_name": "com.droid27.transparentclockweather",
       "category": "weather",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:52:49.840309+00:00"
+      "last_scanned": "2026-12-20T02:23:29.449118+00:00"
     },
     "com.dropbox.android": {
       "package_name": "com.dropbox.android",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:29:40.392877+00:00"
+      "last_scanned": "2026-12-20T02:20:30.989328+00:00"
     },
     "com.duckduckgo.mobile.android": {
       "package_name": "com.duckduckgo.mobile.android",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:37:33.318629+00:00"
+      "last_scanned": "2026-12-20T02:22:58.853230+00:00"
     },
     "com.duolingo": {
       "package_name": "com.duolingo",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:12:19.303931+00:00"
+      "last_scanned": "2026-12-20T02:20:52.930730+00:00"
     },
     "com.ea.game.pvz2_row": {
       "package_name": "com.ea.game.pvz2_row",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:07:24.151820+00:00"
+      "last_scanned": "2026-12-20T02:26:11.849942+00:00"
     },
     "com.ebay.mobile": {
       "package_name": "com.ebay.mobile",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:15:21.444054+00:00"
+      "last_scanned": "2026-12-20T02:21:16.998796+00:00"
     },
     "com.endomondo.android": {
       "package_name": "com.endomondo.android",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:20:14.033766+00:00"
+      "last_scanned": "2026-07-31T02:20:14.033766+00:00",
+      "last_error": "package_not_found"
     },
     "com.epicgames.fortnite": {
       "package_name": "com.epicgames.fortnite",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T04:47:08.932926+00:00"
+      "last_scanned": "2026-12-20T02:24:38.025685+00:00"
     },
     "com.espn.fantasy.lm.football": {
       "package_name": "com.espn.fantasy.lm.football",
       "category": "sports",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:53:25.436239+00:00"
+      "last_scanned": "2026-12-20T02:23:23.726504+00:00"
     },
     "com.espn.score_center": {
       "package_name": "com.espn.score_center",
       "category": "sports",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:53:13.040081+00:00"
+      "last_scanned": "2026-12-20T02:23:23.580885+00:00"
     },
     "com.estrongs.android.pop": {
       "package_name": "com.estrongs.android.pop",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:27:43.053095+00:00"
+      "last_scanned": "2026-07-30T23:27:43.053095+00:00",
+      "last_error": "package_not_found"
     },
     "com.etsy.android": {
       "package_name": "com.etsy.android",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:21:15.341361+00:00"
+      "last_scanned": "2026-07-31T00:21:15.341361+00:00",
+      "last_error": "download_failed"
     },
     "com.evernote": {
       "package_name": "com.evernote",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:29:44.254136+00:00"
+      "last_scanned": "2026-12-20T02:20:37.865553+00:00"
     },
     "com.expedia.bookings": {
       "package_name": "com.expedia.bookings",
       "category": "maps",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:47:26.706024+00:00"
+      "last_scanned": "2026-07-31T01:47:26.706024+00:00",
+      "last_error": "download_failed"
     },
     "com.facebook.katana": {
       "package_name": "com.facebook.katana",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:36.776179+00:00"
+      "last_scanned": "2026-12-20T02:20:08.911974+00:00"
     },
     "com.facebook.lite": {
       "package_name": "com.facebook.lite",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:07.837755+00:00"
+      "last_scanned": "2026-12-20T02:20:04.509463+00:00"
     },
     "com.facebook.mlite": {
       "package_name": "com.facebook.mlite",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:02:59.622232+00:00"
+      "last_scanned": "2026-07-30T23:02:59.622232+00:00",
+      "last_error": "package_not_found"
     },
     "com.facebook.orca": {
       "package_name": "com.facebook.orca",
       "category": "communication",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-07-30T22:52:58.079633+00:00",
+      "last_scanned": "2026-12-20T02:19:38.201021+00:00",
       "first_verified_at": "2026-07-30T22:52:58.079633+00:00"
     },
     "com.facebook.pages.app": {
@@ -855,77 +875,79 @@
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-08-03T17:58:32.961204+00:00"
+      "last_scanned": "2026-12-20T02:27:51.281728+00:00"
     },
     "com.fidelity.android": {
       "package_name": "com.fidelity.android",
       "category": "finance",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:15:38.578411+00:00"
+      "last_scanned": "2026-12-20T02:22:20.954306+00:00"
     },
     "com.fitbit.FitbitMobile": {
       "package_name": "com.fitbit.FitbitMobile",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:22:12.641173+00:00"
+      "last_scanned": "2026-12-20T02:22:34.118918+00:00"
     },
     "com.flashscore": {
       "package_name": "com.flashscore",
       "category": "sports",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:53:06.757595+00:00"
+      "last_scanned": "2026-07-31T02:53:06.757595+00:00",
+      "last_error": "package_not_found"
     },
     "com.flickr.android": {
       "package_name": "com.flickr.android",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:02:04.746598+00:00"
+      "last_scanned": "2026-12-20T02:20:10.908115+00:00"
     },
     "com.foxit.mobile.pdf.lite": {
       "package_name": "com.foxit.mobile.pdf.lite",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:32:40.285352+00:00"
+      "last_scanned": "2026-12-20T02:20:44.236900+00:00"
     },
     "com.foxsports.android": {
       "package_name": "com.foxsports.android",
       "category": "sports",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:52:05.131823+00:00"
+      "last_scanned": "2026-07-31T02:52:05.131823+00:00",
+      "last_error": "download_failed"
     },
     "com.gameloft.android.ANMP.GloftA8HM": {
       "package_name": "com.gameloft.android.ANMP.GloftA8HM",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:05:59.162495+00:00"
+      "last_scanned": "2026-12-20T02:25:42.318212+00:00"
     },
     "com.google.android.GoogleCamera": {
       "package_name": "com.google.android.GoogleCamera",
       "category": "photography",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:00:34.898181+00:00"
+      "last_scanned": "2026-12-20T02:23:32.734291+00:00"
     },
     "com.google.android.apps.accessibility.auditor": {
       "package_name": "com.google.android.apps.accessibility.auditor",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:32:37.350654+00:00"
+      "last_scanned": "2026-12-20T02:22:40.216072+00:00"
     },
     "com.google.android.apps.adm": {
       "package_name": "com.google.android.apps.adm",
       "category": "maps",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-08-08T17:25:08.997175+00:00",
+      "last_scanned": "2026-12-20T02:27:55.890639+00:00",
       "first_verified_at": "2026-08-08T17:25:08.997175+00:00"
     },
     "com.google.android.apps.authenticator2": {
@@ -933,84 +955,86 @@
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:47:48.997132+00:00"
+      "last_scanned": "2026-12-20T02:23:08.494039+00:00"
     },
     "com.google.android.apps.classroom": {
       "package_name": "com.google.android.apps.classroom",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:36:49.824858+00:00"
+      "last_scanned": "2026-12-20T02:20:50.992217+00:00"
     },
     "com.google.android.apps.cloudprint": {
       "package_name": "com.google.android.apps.cloudprint",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:29:49.291914+00:00"
+      "last_scanned": "2026-07-30T23:29:49.291914+00:00",
+      "last_error": "package_not_found"
     },
     "com.google.android.apps.docs": {
       "package_name": "com.google.android.apps.docs",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:09:16.629322+00:00"
+      "last_scanned": "2026-12-20T02:20:19.733388+00:00"
     },
     "com.google.android.apps.docs.editors.docs": {
       "package_name": "com.google.android.apps.docs.editors.docs",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:11:44.284107+00:00"
+      "last_scanned": "2026-12-20T02:20:22.557955+00:00"
     },
     "com.google.android.apps.docs.editors.sheets": {
       "package_name": "com.google.android.apps.docs.editors.sheets",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:25:47.226328+00:00"
+      "last_scanned": "2026-12-20T02:20:22.277223+00:00"
     },
     "com.google.android.apps.docs.editors.slides": {
       "package_name": "com.google.android.apps.docs.editors.slides",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:25:15.441970+00:00"
+      "last_scanned": "2026-12-20T02:20:26.223173+00:00"
     },
     "com.google.android.apps.fitness": {
       "package_name": "com.google.android.apps.fitness",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:17:53.831058+00:00"
+      "last_scanned": "2026-12-20T02:22:23.971509+00:00"
     },
     "com.google.android.apps.gcs": {
       "package_name": "com.google.android.apps.gcs",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:30:19.745517+00:00"
+      "last_scanned": "2026-07-31T02:30:19.745517+00:00",
+      "last_error": "package_not_found"
     },
     "com.google.android.apps.googlevoice": {
       "package_name": "com.google.android.apps.googlevoice",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-08-03T17:58:32.947323+00:00"
+      "last_scanned": "2026-12-20T02:27:49.012029+00:00"
     },
     "com.google.android.apps.magazines": {
       "package_name": "com.google.android.apps.magazines",
       "category": "news",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:50:53.810167+00:00"
+      "last_scanned": "2026-12-20T02:23:17.000501+00:00"
     },
     "com.google.android.apps.maps": {
       "package_name": "com.google.android.apps.maps",
       "category": "maps",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-07-31T01:24:21.039707+00:00",
+      "last_scanned": "2026-12-20T02:21:54.089296+00:00",
       "first_verified_at": "2026-07-31T01:24:21.039707+00:00"
     },
     "com.google.android.apps.mapslite": {
@@ -1018,14 +1042,14 @@
       "category": "maps",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:24:25.919817+00:00"
+      "last_scanned": "2026-12-20T02:21:38.520366+00:00"
     },
     "com.google.android.apps.messaging": {
       "package_name": "com.google.android.apps.messaging",
       "category": "communication",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-07-30T22:52:58.053094+00:00",
+      "last_scanned": "2026-12-20T02:19:38.788087+00:00",
       "first_verified_at": "2026-07-30T22:52:58.053094+00:00"
     },
     "com.google.android.apps.nbu.files": {
@@ -1033,63 +1057,65 @@
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:28:01.876568+00:00"
+      "last_scanned": "2026-12-20T02:20:29.941414+00:00"
     },
     "com.google.android.apps.pdfviewer": {
       "package_name": "com.google.android.apps.pdfviewer",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:32:09.012044+00:00"
+      "last_scanned": "2026-07-30T23:32:09.012044+00:00",
+      "last_error": "package_not_found"
     },
     "com.google.android.apps.photos": {
       "package_name": "com.google.android.apps.photos",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:33:54.387525+00:00"
+      "last_scanned": "2026-12-20T02:22:50.361192+00:00"
     },
     "com.google.android.apps.plus": {
       "package_name": "com.google.android.apps.plus",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:03:45.143847+00:00"
+      "last_scanned": "2026-07-30T23:03:45.143847+00:00",
+      "last_error": "package_not_found"
     },
     "com.google.android.apps.tachyon": {
       "package_name": "com.google.android.apps.tachyon",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:01.366734+00:00"
+      "last_scanned": "2026-12-20T02:19:59.122568+00:00"
     },
     "com.google.android.apps.translate": {
       "package_name": "com.google.android.apps.translate",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:33:04.921489+00:00"
+      "last_scanned": "2026-12-20T02:20:45.017065+00:00"
     },
     "com.google.android.apps.walletnfcrel": {
       "package_name": "com.google.android.apps.walletnfcrel",
       "category": "finance",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:41:56.080840+00:00"
+      "last_scanned": "2026-12-20T02:21:57.873411+00:00"
     },
     "com.google.android.apps.weather": {
       "package_name": "com.google.android.apps.weather",
       "category": "weather",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:50:13.937107+00:00"
+      "last_scanned": "2026-12-20T02:23:14.213590+00:00"
     },
     "com.google.android.calendar": {
       "package_name": "com.google.android.calendar",
       "category": "productivity",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-07-30T23:07:06.798047+00:00",
+      "last_scanned": "2026-12-20T02:20:17.534198+00:00",
       "first_verified_at": "2026-07-30T23:07:06.798047+00:00"
     },
     "com.google.android.deskclock": {
@@ -1097,413 +1123,421 @@
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:33:58.783597+00:00"
+      "last_scanned": "2026-12-20T02:22:45.588104+00:00"
     },
     "com.google.android.dialer": {
       "package_name": "com.google.android.dialer",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:00.437070+00:00"
+      "last_scanned": "2026-12-20T02:19:55.893691+00:00"
     },
     "com.google.android.gm": {
       "package_name": "com.google.android.gm",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:27:34.585651+00:00"
+      "last_scanned": "2026-12-20T02:20:16.698224+00:00"
     },
     "com.google.android.gms": {
       "package_name": "com.google.android.gms",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-08-08T17:40:44.809383+00:00"
+      "last_scanned": "2026-12-20T02:28:58.205901+00:00"
     },
     "com.google.android.googlequicksearchbox": {
       "package_name": "com.google.android.googlequicksearchbox",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:48:02.873067+00:00"
+      "last_scanned": "2026-12-20T02:22:50.101263+00:00"
     },
     "com.google.android.inputmethod.latin": {
       "package_name": "com.google.android.inputmethod.latin",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:32:46.064714+00:00"
+      "last_scanned": "2026-12-20T02:22:45.221776+00:00"
     },
     "com.google.android.keep": {
       "package_name": "com.google.android.keep",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:28:18.907645+00:00"
+      "last_scanned": "2026-12-20T02:20:33.245845+00:00"
     },
     "com.google.android.videos": {
       "package_name": "com.google.android.videos",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:02:10.012504+00:00"
+      "last_scanned": "2026-12-20T02:21:06.789834+00:00"
     },
     "com.google.android.youtube": {
       "package_name": "com.google.android.youtube",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:56:25.462638+00:00"
+      "last_scanned": "2026-12-20T02:20:59.792217+00:00"
     },
     "com.groupme.android": {
       "package_name": "com.groupme.android",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-08-03T17:58:32.965223+00:00"
+      "last_scanned": "2026-12-20T02:27:58.471429+00:00"
     },
     "com.groupon": {
       "package_name": "com.groupon",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:33:21.170563+00:00"
+      "last_scanned": "2026-12-20T02:21:38.915358+00:00"
     },
     "com.grubhub.android": {
       "package_name": "com.grubhub.android",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:02:36.172782+00:00"
+      "last_scanned": "2026-12-20T02:21:31.370103+00:00"
     },
     "com.halfbrick.jetpackjoyride": {
       "package_name": "com.halfbrick.jetpackjoyride",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:18:02.884690+00:00"
+      "last_scanned": "2026-12-20T02:27:24.718528+00:00"
     },
     "com.here.app.maps": {
       "package_name": "com.here.app.maps",
       "category": "maps",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:29:40.930961+00:00"
+      "last_scanned": "2026-12-20T02:21:43.766425+00:00"
     },
     "com.hippo.hippo": {
       "package_name": "com.hippo.hippo",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:20:44.863629+00:00"
+      "last_scanned": "2026-07-31T05:20:44.863629+00:00",
+      "last_error": "package_not_found"
     },
     "com.hopper.mountainview.play": {
       "package_name": "com.hopper.mountainview.play",
       "category": "maps",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:47:45.889543+00:00"
+      "last_scanned": "2026-12-20T02:21:57.062714+00:00"
     },
     "com.huawei.camera": {
       "package_name": "com.huawei.camera",
       "category": "photography",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:00:50.508913+00:00"
+      "last_scanned": "2026-07-31T03:00:50.508913+00:00",
+      "last_error": "package_not_found"
     },
     "com.hulu.plus": {
       "package_name": "com.hulu.plus",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:42:45.957215+00:00"
+      "last_scanned": "2026-12-20T02:20:55.547812+00:00"
     },
     "com.ichi2.anki": {
       "package_name": "com.ichi2.anki",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:34:31.554727+00:00"
+      "last_scanned": "2026-12-20T02:20:49.001707+00:00"
     },
     "com.imangi.templerun": {
       "package_name": "com.imangi.templerun",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:13:59.020714+00:00"
+      "last_scanned": "2026-12-20T02:26:42.732231+00:00"
     },
     "com.imangi.templerun2": {
       "package_name": "com.imangi.templerun2",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:14:33.364265+00:00"
+      "last_scanned": "2026-12-20T02:26:45.899638+00:00"
     },
     "com.imdb.mobile": {
       "package_name": "com.imdb.mobile",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:54:15.964535+00:00"
+      "last_scanned": "2026-12-20T02:21:07.678963+00:00"
     },
     "com.imo.android.imoim": {
       "package_name": "com.imo.android.imoim",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:52:58.506845+00:00"
+      "last_scanned": "2026-12-20T02:19:47.956681+00:00"
     },
     "com.instacart.client": {
       "package_name": "com.instacart.client",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:17:53.270984+00:00"
+      "last_scanned": "2026-12-20T02:21:37.204790+00:00"
     },
     "com.instagram.android": {
       "package_name": "com.instagram.android",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:27:31.632895+00:00"
+      "last_scanned": "2026-12-20T02:20:07.131350+00:00"
     },
     "com.instagram.lite": {
       "package_name": "com.instagram.lite",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-08-03T17:58:32.930658+00:00"
+      "last_scanned": "2026-12-20T02:27:42.859362+00:00"
     },
     "com.jd.app.reader": {
       "package_name": "com.jd.app.reader",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:15:46.747949+00:00"
+      "last_scanned": "2026-07-31T00:15:46.747949+00:00",
+      "last_error": "package_not_found"
     },
     "com.kakao.talk": {
       "package_name": "com.kakao.talk",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-08-03T17:58:32.911301+00:00"
+      "last_scanned": "2026-12-20T02:27:50.738592+00:00"
     },
     "com.kayak.android": {
       "package_name": "com.kayak.android",
       "category": "maps",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:46:23.847509+00:00"
+      "last_scanned": "2026-07-31T01:46:23.847509+00:00",
+      "last_error": "download_failed"
     },
     "com.keramidas.TitaniumBackup": {
       "package_name": "com.keramidas.TitaniumBackup",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:48:17.692181+00:00"
+      "last_scanned": "2026-07-31T02:48:17.692181+00:00",
+      "last_error": "package_not_found"
     },
     "com.ketchapp.ballz": {
       "package_name": "com.ketchapp.ballz",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:20:40.141784+00:00"
+      "last_scanned": "2026-12-20T02:27:23.854085+00:00"
     },
     "com.ketchapp.stack": {
       "package_name": "com.ketchapp.stack",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:20:45.940327+00:00"
+      "last_scanned": "2026-12-20T02:27:33.320082+00:00"
     },
     "com.kiloo.subwaysurf": {
       "package_name": "com.kiloo.subwaysurf",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:16:18.041723+00:00"
+      "last_scanned": "2026-12-20T02:27:02.590031+00:00"
     },
     "com.king.bubblewitch3": {
       "package_name": "com.king.bubblewitch3",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:09:53.311908+00:00"
+      "last_scanned": "2026-12-20T02:24:30.890325+00:00"
     },
     "com.king.candycrushjellysaga": {
       "package_name": "com.king.candycrushjellysaga",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T04:38:48.506568+00:00"
+      "last_scanned": "2026-12-20T02:24:22.665429+00:00"
     },
     "com.king.candycrushsaga": {
       "package_name": "com.king.candycrushsaga",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:54:53.155906+00:00"
+      "last_scanned": "2026-12-20T02:24:22.057005+00:00"
     },
     "com.king.farmheroessaga": {
       "package_name": "com.king.farmheroessaga",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T04:44:04.403126+00:00"
+      "last_scanned": "2026-12-20T02:24:25.232302+00:00"
     },
     "com.linkedin.android": {
       "package_name": "com.linkedin.android",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:58:38.519645+00:00"
+      "last_scanned": "2026-12-20T02:20:09.865161+00:00"
     },
     "com.mapfactor.navigator": {
       "package_name": "com.mapfactor.navigator",
       "category": "maps",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:35:23.754766+00:00"
+      "last_scanned": "2026-12-20T02:21:56.683644+00:00"
     },
     "com.mapmyrun.android2": {
       "package_name": "com.mapmyrun.android2",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:26:17.190865+00:00"
+      "last_scanned": "2026-12-20T02:22:38.088888+00:00"
     },
     "com.marriott.mrt": {
       "package_name": "com.marriott.mrt",
       "category": "travel",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:08:43.860203+00:00"
+      "last_scanned": "2026-12-20T02:23:36.472165+00:00"
     },
     "com.medium.reader": {
       "package_name": "com.medium.reader",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:03:36.288606+00:00"
+      "last_scanned": "2026-12-20T02:20:12.271972+00:00"
     },
     "com.meetup": {
       "package_name": "com.meetup",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-08-03T17:58:32.989923+00:00"
+      "last_scanned": "2026-12-20T02:28:00.280417+00:00"
     },
     "com.miHoYo.GenshinImpact": {
       "package_name": "com.miHoYo.GenshinImpact",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:16:54.516923+00:00"
+      "last_scanned": "2026-12-20T02:27:23.267593+00:00"
     },
     "com.microsoft.emmx": {
       "package_name": "com.microsoft.emmx",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:45:59.086226+00:00"
+      "last_scanned": "2026-12-20T02:23:09.874841+00:00"
     },
     "com.microsoft.office.excel": {
       "package_name": "com.microsoft.office.excel",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:27:10.692795+00:00"
+      "last_scanned": "2026-12-20T02:20:26.973991+00:00"
     },
     "com.microsoft.office.outlook": {
       "package_name": "com.microsoft.office.outlook",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:27:40.559367+00:00"
+      "last_scanned": "2026-12-20T02:20:29.825605+00:00"
     },
     "com.microsoft.office.powerpoint": {
       "package_name": "com.microsoft.office.powerpoint",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:27:31.703409+00:00"
+      "last_scanned": "2026-12-20T02:20:27.346010+00:00"
     },
     "com.microsoft.office.word": {
       "package_name": "com.microsoft.office.word",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:26:45.930923+00:00"
+      "last_scanned": "2026-12-20T02:20:24.315971+00:00"
     },
     "com.microsoft.skydrive": {
       "package_name": "com.microsoft.skydrive",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:27:34.406285+00:00"
+      "last_scanned": "2026-12-20T02:20:28.835546+00:00"
     },
     "com.microsoft.teams": {
       "package_name": "com.microsoft.teams",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:26:31.920950+00:00"
+      "last_scanned": "2026-12-20T02:20:01.837914+00:00"
     },
     "com.microsoft.translator": {
       "package_name": "com.microsoft.translator",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:32:35.779276+00:00"
+      "last_scanned": "2026-12-20T02:20:45.039914+00:00"
     },
     "com.miniclip.agar.io": {
       "package_name": "com.miniclip.agar.io",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:11:08.331902+00:00"
+      "last_scanned": "2026-12-20T02:26:16.835187+00:00"
     },
     "com.miniclip.eightballpool": {
       "package_name": "com.miniclip.eightballpool",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:07:08.633045+00:00"
+      "last_scanned": "2026-12-20T02:25:54.223626+00:00"
     },
     "com.miniclip.plagueinc": {
       "package_name": "com.miniclip.plagueinc",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:11:27.166503+00:00"
+      "last_scanned": "2026-12-20T02:26:08.296432+00:00"
     },
     "com.miui.home": {
       "package_name": "com.miui.home",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:34:50.754127+00:00"
+      "last_scanned": "2026-07-31T02:34:50.754127+00:00",
+      "last_error": "package_not_found"
     },
     "com.miui.securitycenter": {
       "package_name": "com.miui.securitycenter",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:35:10.275857+00:00"
+      "last_scanned": "2026-07-31T02:35:10.275857+00:00",
+      "last_error": "package_not_found"
     },
     "com.mojang.minecraftedu": {
       "package_name": "com.mojang.minecraftedu",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:47:35.925243+00:00"
+      "last_scanned": "2026-12-20T02:27:39.927733+00:00"
     },
     "com.motorola.camera": {
       "package_name": "com.motorola.camera",
       "category": "photography",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:00:17.670708+00:00"
+      "last_scanned": "2026-07-31T03:00:17.670708+00:00",
+      "last_error": "package_not_found"
     },
     "com.moviuscorp.movius": {
       "package_name": "com.moviuscorp.movius",
@@ -1518,294 +1552,301 @@
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:14:09.229914+00:00"
+      "last_scanned": "2026-12-20T02:21:08.612360+00:00"
     },
     "com.myfitnesspal.android": {
       "package_name": "com.myfitnesspal.android",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:24:43.288361+00:00"
+      "last_scanned": "2026-12-20T02:22:33.254125+00:00"
     },
     "com.ncsoft.lineage": {
       "package_name": "com.ncsoft.lineage",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:17:44.854987+00:00"
+      "last_scanned": "2026-07-31T05:17:44.854987+00:00",
+      "last_error": "package_not_found"
     },
     "com.netflix.mediaclient": {
       "package_name": "com.netflix.mediaclient",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:42:22.323402+00:00"
+      "last_scanned": "2026-12-20T02:20:55.372426+00:00"
     },
     "com.netmarble.lin2": {
       "package_name": "com.netmarble.lin2",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:17:15.962153+00:00"
+      "last_scanned": "2026-07-31T05:17:15.962153+00:00",
+      "last_error": "package_not_found"
     },
     "com.netmarble.mherosgb": {
       "package_name": "com.netmarble.mherosgb",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:21:14.391356+00:00"
+      "last_scanned": "2026-12-20T02:27:23.393230+00:00"
     },
     "com.nextcloud.client": {
       "package_name": "com.nextcloud.client",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:02.628934+00:00"
+      "last_scanned": "2026-12-20T02:20:01.567458+00:00"
     },
     "com.nextdoor": {
       "package_name": "com.nextdoor",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-08-03T17:58:32.990541+00:00"
+      "last_scanned": "2026-12-20T02:28:01.970552+00:00"
     },
     "com.nianticlabs.pikmin": {
       "package_name": "com.nianticlabs.pikmin",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T04:22:37.936721+00:00"
+      "last_scanned": "2026-12-20T02:24:46.730789+00:00"
     },
     "com.nianticlabs.pokemongo": {
       "package_name": "com.nianticlabs.pokemongo",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T04:11:56.230425+00:00"
+      "last_scanned": "2026-12-20T02:24:30.442339+00:00"
     },
     "com.nianticproject.ingress": {
       "package_name": "com.nianticproject.ingress",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T04:40:19.597752+00:00"
+      "last_scanned": "2026-12-20T02:25:24.707151+00:00"
     },
     "com.nike.plusgps": {
       "package_name": "com.nike.plusgps",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:20:05.291393+00:00"
+      "last_scanned": "2026-12-20T02:22:36.314632+00:00"
     },
     "com.nintendo.zara": {
       "package_name": "com.nintendo.zara",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:19:13.369569+00:00"
+      "last_scanned": "2026-12-20T02:27:15.254232+00:00"
     },
     "com.nintendo.znca": {
       "package_name": "com.nintendo.znca",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:14:57.282109+00:00"
+      "last_scanned": "2026-12-20T02:26:50.669970+00:00"
     },
     "com.nytimes.android": {
       "package_name": "com.nytimes.android",
       "category": "news",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:52:41.009233+00:00"
+      "last_scanned": "2026-12-20T02:23:20.596206+00:00"
     },
     "com.oneplus.calculator": {
       "package_name": "com.oneplus.calculator",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:35:02.595221+00:00"
+      "last_scanned": "2026-07-31T02:35:02.595221+00:00",
+      "last_error": "package_not_found"
     },
     "com.oneplus.camera": {
       "package_name": "com.oneplus.camera",
       "category": "photography",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:01:09.297745+00:00"
+      "last_scanned": "2026-07-31T03:01:09.297745+00:00",
+      "last_error": "package_not_found"
     },
     "com.oneplus.launcher": {
       "package_name": "com.oneplus.launcher",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:34:53.517434+00:00"
+      "last_scanned": "2026-07-31T02:34:53.517434+00:00",
+      "last_error": "package_not_found"
     },
     "com.opera.browser": {
       "package_name": "com.opera.browser",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:48:45.147367+00:00"
+      "last_scanned": "2026-12-20T02:23:07.568236+00:00"
     },
     "com.opera.mini.native": {
       "package_name": "com.opera.mini.native",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:42:49.316593+00:00"
+      "last_scanned": "2026-12-20T02:23:01.546129+00:00"
     },
     "com.outfit7.mytalkingangelafree": {
       "package_name": "com.outfit7.mytalkingangelafree",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:11:56.590124+00:00"
+      "last_scanned": "2026-12-20T02:26:34.337565+00:00"
     },
     "com.outfit7.mytalkingtom2": {
       "package_name": "com.outfit7.mytalkingtom2",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:13:51.274849+00:00"
+      "last_scanned": "2026-12-20T02:26:25.922066+00:00"
     },
     "com.overdrive.mobile.android.libby": {
       "package_name": "com.overdrive.mobile.android.libby",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:03:56.027107+00:00"
+      "last_scanned": "2026-12-20T02:21:09.493054+00:00"
     },
     "com.pandora.android": {
       "package_name": "com.pandora.android",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:45:57.927326+00:00"
+      "last_scanned": "2026-12-20T02:21:01.894058+00:00"
     },
     "com.paypal.android.p2pmobile": {
       "package_name": "com.paypal.android.p2pmobile",
       "category": "finance",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:46:02.970597+00:00"
+      "last_scanned": "2026-12-20T02:22:03.401162+00:00"
     },
     "com.peacocktv.peacockandroid": {
       "package_name": "com.peacocktv.peacockandroid",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:43:37.499865+00:00"
+      "last_scanned": "2026-12-20T02:20:57.285191+00:00"
     },
     "com.phonepe.app": {
       "package_name": "com.phonepe.app",
       "category": "finance",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:19:42.109496+00:00"
+      "last_scanned": "2026-12-20T02:22:28.604297+00:00"
     },
     "com.picsart.studio": {
       "package_name": "com.picsart.studio",
       "category": "photography",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:01:09.144508+00:00"
+      "last_scanned": "2026-07-31T03:01:09.144508+00:00",
+      "last_error": "download_failed"
     },
     "com.pinterest": {
       "package_name": "com.pinterest",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:38.539150+00:00"
+      "last_scanned": "2026-12-20T02:20:05.592616+00:00"
     },
     "com.postmates.android": {
       "package_name": "com.postmates.android",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:39:28.546470+00:00"
+      "last_scanned": "2026-12-20T02:21:37.151264+00:00"
     },
     "com.pubg.imobile": {
       "package_name": "com.pubg.imobile",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:01:44.994679+00:00"
+      "last_scanned": "2026-12-20T02:30:20.165410+00:00"
     },
     "com.pubg.newstate": {
       "package_name": "com.pubg.newstate",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:11:24.538425+00:00"
+      "last_scanned": "2026-12-20T02:30:20.172957+00:00"
     },
     "com.quora.android": {
       "package_name": "com.quora.android",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:02:40.730256+00:00"
+      "last_scanned": "2026-12-20T02:20:11.836777+00:00"
     },
     "com.rarlab.rar": {
       "package_name": "com.rarlab.rar",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:48:48.661700+00:00"
+      "last_scanned": "2026-12-20T02:23:10.421749+00:00"
     },
     "com.reddit.frontpage": {
       "package_name": "com.reddit.frontpage",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:57:51.558732+00:00"
+      "last_scanned": "2026-12-20T02:20:09.543142+00:00"
     },
     "com.revolut.revolut": {
       "package_name": "com.revolut.revolut",
       "category": "finance",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:59:10.497089+00:00"
+      "last_scanned": "2026-12-20T02:22:05.134485+00:00"
     },
     "com.robinhood.android": {
       "package_name": "com.robinhood.android",
       "category": "finance",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:19:39.394421+00:00"
+      "last_scanned": "2026-12-20T02:30:18.897637+00:00"
     },
     "com.roblox.client": {
       "package_name": "com.roblox.client",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:06:28.079325+00:00"
+      "last_scanned": "2026-12-20T02:20:15.709651+00:00"
     },
     "com.rovio.angrybirds": {
       "package_name": "com.rovio.angrybirds",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:11:25.028060+00:00"
+      "last_scanned": "2026-07-31T05:11:25.028060+00:00",
+      "last_error": "package_not_found"
     },
     "com.rovio.baba": {
       "package_name": "com.rovio.baba",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:15:09.213488+00:00"
+      "last_scanned": "2026-12-20T02:27:14.066545+00:00"
     },
     "com.runtastic.android": {
       "package_name": "com.runtastic.android",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:32:02.731689+00:00"
+      "last_scanned": "2026-12-20T02:22:41.598294+00:00"
     },
     "com.samsung.android.app.find": {
       "package_name": "com.samsung.android.app.find",
       "category": "maps",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-08-08T17:33:45.626932+00:00",
+      "last_scanned": "2026-12-20T02:28:38.237262+00:00",
       "first_verified_at": "2026-08-08T17:33:45.626932+00:00"
     },
     "com.samsung.android.bixby.wakeup": {
@@ -1813,49 +1854,52 @@
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:34:41.183603+00:00"
+      "last_scanned": "2026-07-31T02:34:41.183603+00:00",
+      "last_error": "package_not_found"
     },
     "com.samsung.android.calendar": {
       "package_name": "com.samsung.android.calendar",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:34:23.294164+00:00"
+      "last_scanned": "2026-12-20T02:22:51.430998+00:00"
     },
     "com.samsung.android.contacts": {
       "package_name": "com.samsung.android.contacts",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:34:17.268942+00:00"
+      "last_scanned": "2026-07-31T02:34:17.268942+00:00",
+      "last_error": "package_not_found"
     },
     "com.samsung.android.messaging": {
       "package_name": "com.samsung.android.messaging",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:34:40.369019+00:00"
+      "last_scanned": "2026-07-31T02:34:40.369019+00:00",
+      "last_error": "package_not_found"
     },
     "com.schwab.mobile": {
       "package_name": "com.schwab.mobile",
       "category": "finance",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:19:44.703036+00:00"
+      "last_scanned": "2026-12-20T02:22:33.477480+00:00"
     },
     "com.sec.android.app.sbrowser": {
       "package_name": "com.sec.android.app.sbrowser",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:35:53.895810+00:00"
+      "last_scanned": "2026-12-20T02:22:54.013833+00:00"
     },
     "com.sec.android.app.shealth": {
       "package_name": "com.sec.android.app.shealth",
       "category": "health",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-08-08T17:37:47.465120+00:00",
+      "last_scanned": "2026-12-20T02:28:56.871370+00:00",
       "first_verified_at": "2026-08-08T17:37:47.465120+00:00"
     },
     "com.sec.android.app.voicenote": {
@@ -1863,126 +1907,129 @@
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:34:15.904076+00:00"
+      "last_scanned": "2026-12-20T02:22:49.212679+00:00"
     },
     "com.sega.sonicdash": {
       "package_name": "com.sega.sonicdash",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:16:43.719438+00:00"
+      "last_scanned": "2026-12-20T02:27:00.280379+00:00"
     },
     "com.shazam.android": {
       "package_name": "com.shazam.android",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:51:59.235453+00:00"
+      "last_scanned": "2026-12-20T02:21:03.510032+00:00"
     },
     "com.simplemobiletools.calculator": {
       "package_name": "com.simplemobiletools.calculator",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:35:19.166655+00:00"
+      "last_scanned": "2026-12-20T02:22:54.477594+00:00"
     },
     "com.simplemobiletools.calendar": {
       "package_name": "com.simplemobiletools.calendar",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:37:48.893243+00:00"
+      "last_scanned": "2026-12-20T02:22:57.768430+00:00"
     },
     "com.simplemobiletools.clock": {
       "package_name": "com.simplemobiletools.clock",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:36:05.890556+00:00"
+      "last_scanned": "2026-12-20T02:22:57.495621+00:00"
     },
     "com.simplemobiletools.contacts": {
       "package_name": "com.simplemobiletools.contacts",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:00.436517+00:00"
+      "last_scanned": "2026-12-20T02:19:55.422174+00:00"
     },
     "com.simplemobiletools.filemanager": {
       "package_name": "com.simplemobiletools.filemanager",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:36:40.626470+00:00"
+      "last_scanned": "2026-12-20T02:22:53.872558+00:00"
     },
     "com.simplemobiletools.gallery": {
       "package_name": "com.simplemobiletools.gallery",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:36:54.046771+00:00"
+      "last_scanned": "2026-12-20T02:22:54.340595+00:00"
     },
     "com.simplemobiletools.notes": {
       "package_name": "com.simplemobiletools.notes",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:36:46.093261+00:00"
+      "last_scanned": "2026-12-20T02:22:57.322608+00:00"
     },
     "com.skype.raider": {
       "package_name": "com.skype.raider",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:52:56.412067+00:00"
+      "last_scanned": "2026-07-30T22:52:56.412067+00:00",
+      "last_error": "package_not_found"
     },
     "com.slack": {
       "package_name": "com.slack",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:52:56.617255+00:00"
+      "last_scanned": "2026-07-30T22:52:56.617255+00:00",
+      "last_error": "package_not_found"
     },
     "com.snapchat.android": {
       "package_name": "com.snapchat.android",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:52:56.407817+00:00"
+      "last_scanned": "2026-12-20T02:19:37.505735+00:00"
     },
     "com.sonyliv": {
       "package_name": "com.sonyliv",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:03:49.795788+00:00"
+      "last_scanned": "2026-12-20T02:21:08.288420+00:00"
     },
     "com.soundcloud.android": {
       "package_name": "com.soundcloud.android",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:55:31.081875+00:00"
+      "last_scanned": "2026-12-20T02:21:02.919754+00:00"
     },
     "com.southwest.mobile": {
       "package_name": "com.southwest.mobile",
       "category": "travel",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:06:24.830334+00:00"
+      "last_scanned": "2026-07-31T03:06:24.830334+00:00",
+      "last_error": "package_not_found"
     },
     "com.spotify.music": {
       "package_name": "com.spotify.music",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:45:05.469942+00:00"
+      "last_scanned": "2026-12-20T02:21:04.923202+00:00"
     },
     "com.sprint.sdcplus": {
       "package_name": "com.sprint.sdcplus",
       "category": "communication",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-08-08T17:34:42.695115+00:00",
+      "last_scanned": "2026-12-20T02:28:26.653691+00:00",
       "first_verified_at": "2026-08-08T17:34:42.695115+00:00"
     },
     "com.strava": {
@@ -1990,126 +2037,129 @@
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:32:12.782509+00:00"
+      "last_scanned": "2026-12-20T02:22:33.719977+00:00"
     },
     "com.supercell.boombeach": {
       "package_name": "com.supercell.boombeach",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:23:11.741912+00:00"
+      "last_scanned": "2026-12-20T02:24:12.514315+00:00"
     },
     "com.supercell.brawlstars": {
       "package_name": "com.supercell.brawlstars",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T04:57:31.432605+00:00"
+      "last_scanned": "2026-12-20T02:30:20.158744+00:00"
     },
     "com.supercell.clashofclans": {
       "package_name": "com.supercell.clashofclans",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:22:16.004003+00:00"
+      "last_scanned": "2026-12-20T02:24:16.163043+00:00"
     },
     "com.supercell.clashroyale": {
       "package_name": "com.supercell.clashroyale",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:37:25.611312+00:00"
+      "last_scanned": "2026-12-20T02:24:13.249799+00:00"
     },
     "com.supercell.hayday": {
       "package_name": "com.supercell.hayday",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:21:58.620775+00:00"
+      "last_scanned": "2026-12-20T02:25:03.679480+00:00"
     },
     "com.sygic.aura": {
       "package_name": "com.sygic.aura",
       "category": "maps",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:39:28.296472+00:00"
+      "last_scanned": "2026-12-20T02:21:49.214784+00:00"
     },
     "com.taobao.taobao": {
       "package_name": "com.taobao.taobao",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:38:31.708796+00:00"
+      "last_scanned": "2026-07-31T00:38:31.708796+00:00",
+      "last_error": "download_failed"
     },
     "com.target.ui": {
       "package_name": "com.target.ui",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:18:26.728287+00:00"
+      "last_scanned": "2026-12-20T02:21:19.984558+00:00"
     },
     "com.tencent.ig": {
       "package_name": "com.tencent.ig",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T04:57:32.110897+00:00"
+      "last_scanned": "2026-12-20T02:25:52.814761+00:00"
     },
     "com.tencent.lolm": {
       "package_name": "com.tencent.lolm",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:17:49.881058+00:00"
+      "last_scanned": "2026-07-31T05:17:49.881058+00:00",
+      "last_error": "package_not_found"
     },
     "com.tencent.mm": {
       "package_name": "com.tencent.mm",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:52:58.954934+00:00"
+      "last_scanned": "2026-12-20T02:19:53.645383+00:00"
     },
     "com.tencent.mobileqq": {
       "package_name": "com.tencent.mobileqq",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:52:58.847061+00:00"
+      "last_scanned": "2026-12-20T02:19:52.678271+00:00"
     },
     "com.tencent.tmgp.sgame": {
       "package_name": "com.tencent.tmgp.sgame",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:14:41.365999+00:00"
+      "last_scanned": "2026-07-31T05:14:41.365999+00:00",
+      "last_error": "package_not_found"
     },
     "com.termux": {
       "package_name": "com.termux",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:47:54.785030+00:00"
+      "last_scanned": "2026-12-20T02:23:10.294458+00:00"
     },
     "com.ticktick.task": {
       "package_name": "com.ticktick.task",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:34:11.563909+00:00"
+      "last_scanned": "2026-12-20T02:20:36.810348+00:00"
     },
     "com.tinder": {
       "package_name": "com.tinder",
       "category": "dating",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:08:00.129559+00:00"
+      "last_scanned": "2026-12-20T02:23:34.528244+00:00"
     },
     "com.tmobile.tuesdays": {
       "package_name": "com.tmobile.tuesdays",
       "category": "shopping",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-08-08T17:40:40.383254+00:00",
+      "last_scanned": "2026-12-20T02:28:05.463647+00:00",
       "first_verified_at": "2026-08-08T17:40:40.383254+00:00"
     },
     "com.todoist": {
@@ -2117,42 +2167,42 @@
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:29:46.126844+00:00"
+      "last_scanned": "2026-12-20T02:20:34.444638+00:00"
     },
     "com.transferwise.android": {
       "package_name": "com.transferwise.android",
       "category": "finance",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:52:08.489408+00:00"
+      "last_scanned": "2026-12-20T02:22:03.422304+00:00"
     },
     "com.trello": {
       "package_name": "com.trello",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:42:59.476284+00:00"
+      "last_scanned": "2026-12-20T02:20:41.498905+00:00"
     },
     "com.tripadvisor.tripadvisor": {
       "package_name": "com.tripadvisor.tripadvisor",
       "category": "travel",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T03:06:12.484593+00:00"
+      "last_scanned": "2026-12-20T02:23:36.297392+00:00"
     },
     "com.tumblr": {
       "package_name": "com.tumblr",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:01:53.369134+00:00"
+      "last_scanned": "2026-12-20T02:20:09.275519+00:00"
     },
     "com.twitter.android": {
       "package_name": "com.twitter.android",
       "category": "communication",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-07-30T22:52:58.844584+00:00",
+      "last_scanned": "2026-12-20T02:19:39.035755+00:00",
       "first_verified_at": "2026-07-30T22:52:58.844584+00:00"
     },
     "com.ubercab": {
@@ -2160,42 +2210,43 @@
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:07:18.987282+00:00"
+      "last_scanned": "2026-12-20T02:21:28.683136+00:00"
     },
     "com.ubercab.eats": {
       "package_name": "com.ubercab.eats",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:15:33.476412+00:00"
+      "last_scanned": "2026-12-20T02:21:26.353654+00:00"
     },
     "com.udemy.android": {
       "package_name": "com.udemy.android",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:42:16.499946+00:00"
+      "last_scanned": "2026-12-20T02:20:53.260863+00:00"
     },
     "com.usbank.mobilebanking": {
       "package_name": "com.usbank.mobilebanking",
       "category": "finance",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:03:29.418826+00:00"
+      "last_scanned": "2026-12-20T02:22:13.194918+00:00"
     },
     "com.verizon.messaging.vzmsgs": {
       "package_name": "com.verizon.messaging.vzmsgs",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:01.367942+00:00"
+      "last_scanned": "2026-07-30T22:53:01.367942+00:00",
+      "last_error": "package_not_found"
     },
     "com.viber.voip": {
       "package_name": "com.viber.voip",
       "category": "communication",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-07-30T22:52:59.312115+00:00",
+      "last_scanned": "2026-12-20T02:19:52.126291+00:00",
       "first_verified_at": "2026-07-30T22:52:59.312115+00:00"
     },
     "com.vsco.cam": {
@@ -2203,56 +2254,56 @@
       "category": "photography",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:59:58.826956+00:00"
+      "last_scanned": "2026-12-20T02:23:29.323472+00:00"
     },
     "com.walmart.android": {
       "package_name": "com.walmart.android",
       "category": "shopping",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:28:24.194297+00:00"
+      "last_scanned": "2026-12-20T02:22:18.600323+00:00"
     },
     "com.washingtonpost.android": {
       "package_name": "com.washingtonpost.android",
       "category": "news",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:51:18.807254+00:00"
+      "last_scanned": "2026-12-20T02:23:20.363727+00:00"
     },
     "com.waze": {
       "package_name": "com.waze",
       "category": "maps",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:35:26.312708+00:00"
+      "last_scanned": "2026-12-20T02:21:47.606086+00:00"
     },
     "com.weather.Weather": {
       "package_name": "com.weather.Weather",
       "category": "weather",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:51:31.709556+00:00"
+      "last_scanned": "2026-12-20T02:23:15.644445+00:00"
     },
     "com.webmd.android": {
       "package_name": "com.webmd.android",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:34:18.333413+00:00"
+      "last_scanned": "2026-12-20T02:22:43.121500+00:00"
     },
     "com.wf.wellsfargomobile": {
       "package_name": "com.wf.wellsfargomobile",
       "category": "finance",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:48:33.788487+00:00"
+      "last_scanned": "2026-12-20T02:22:11.729349+00:00"
     },
     "com.whatsapp": {
       "package_name": "com.whatsapp",
       "category": "communication",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-07-30T22:53:01.617447+00:00",
+      "last_scanned": "2026-12-20T02:19:38.196468+00:00",
       "first_verified_at": "2026-07-30T22:53:01.617447+00:00"
     },
     "com.whatsapp.w4b": {
@@ -2260,119 +2311,122 @@
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-08-03T17:58:32.950497+00:00"
+      "last_scanned": "2026-12-20T02:27:42.213110+00:00"
     },
     "com.wunderground.android.weather": {
       "package_name": "com.wunderground.android.weather",
       "category": "weather",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:50:42.524180+00:00"
+      "last_scanned": "2026-12-20T02:23:15.713853+00:00"
     },
     "com.x3AM.Innovations.Flare.Mobile.App": {
       "package_name": "com.x3AM.Innovations.Flare.Mobile.App",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-08-08T17:31:57.941177+00:00"
+      "last_scanned": "2026-12-20T02:29:02.150434+00:00"
     },
     "com.xiaomi.market": {
       "package_name": "com.xiaomi.market",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:34:56.508276+00:00"
+      "last_scanned": "2026-07-31T02:34:56.508276+00:00",
+      "last_error": "package_not_found"
     },
     "com.yahoo.mobile.client.android.weather": {
       "package_name": "com.yahoo.mobile.client.android.weather",
       "category": "weather",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:51:10.920564+00:00"
+      "last_scanned": "2026-12-20T02:23:30.756273+00:00"
     },
     "com.yazio.android": {
       "package_name": "com.yazio.android",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:33:08.739134+00:00"
+      "last_scanned": "2026-12-20T02:22:55.579028+00:00"
     },
     "com.yik.yak": {
       "package_name": "com.yik.yak",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:02:23.182094+00:00"
+      "last_scanned": "2026-07-30T23:02:23.182094+00:00",
+      "last_error": "package_not_found"
     },
     "com.yodo1.crossyroad": {
       "package_name": "com.yodo1.crossyroad",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:21:23.856278+00:00"
+      "last_scanned": "2026-12-20T02:27:38.622095+00:00"
     },
     "com.zeptolab.ctr.ads": {
       "package_name": "com.zeptolab.ctr.ads",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:23:20.835826+00:00"
+      "last_scanned": "2026-12-20T02:27:47.057043+00:00"
     },
     "com.zhiliaoapp.musically": {
       "package_name": "com.zhiliaoapp.musically",
       "category": "entertainment",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T00:10:25.437342+00:00"
+      "last_scanned": "2026-12-20T02:21:39.283550+00:00"
     },
     "com.zocdoc.android": {
       "package_name": "com.zocdoc.android",
       "category": "health",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:33:19.214211+00:00"
+      "last_scanned": "2026-12-20T02:22:41.609442+00:00"
     },
     "com.zynga.words": {
       "package_name": "com.zynga.words",
       "category": "games",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T05:12:04.738915+00:00"
+      "last_scanned": "2026-12-20T02:26:29.879475+00:00"
     },
     "im.vector.app": {
       "package_name": "im.vector.app",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:02.527396+00:00"
+      "last_scanned": "2026-12-20T02:20:02.799003+00:00"
     },
     "jackpal.androidterm": {
       "package_name": "jackpal.androidterm",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:47:51.092005+00:00"
+      "last_scanned": "2026-07-31T02:47:51.092005+00:00",
+      "last_error": "package_not_found"
     },
     "jp.naver.line.android": {
       "package_name": "jp.naver.line.android",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:52:58.955816+00:00"
+      "last_scanned": "2026-12-20T02:19:53.323398+00:00"
     },
     "net.osmand.plus": {
       "package_name": "net.osmand.plus",
       "category": "maps",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T01:34:57.155369+00:00"
+      "last_scanned": "2026-12-20T02:22:09.341271+00:00"
     },
     "onxmaps.backcountry": {
       "package_name": "onxmaps.backcountry",
       "category": "maps",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-08-08T17:28:01.080213+00:00",
+      "last_scanned": "2026-12-20T02:28:18.932374+00:00",
       "first_verified_at": "2026-08-08T17:28:01.080213+00:00"
     },
     "onxmaps.fish": {
@@ -2380,7 +2434,7 @@
       "category": "maps",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-08-08T17:30:40.906592+00:00",
+      "last_scanned": "2026-12-20T02:28:51.764568+00:00",
       "first_verified_at": "2026-08-08T17:30:40.906592+00:00"
     },
     "onxmaps.hunt": {
@@ -2388,7 +2442,7 @@
       "category": "maps",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-08-08T17:28:24.451642+00:00",
+      "last_scanned": "2026-12-20T02:28:17.488131+00:00",
       "first_verified_at": "2026-08-08T17:28:24.451642+00:00"
     },
     "onxmaps.offroad": {
@@ -2396,7 +2450,7 @@
       "category": "maps",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-08-08T17:32:11.271729+00:00",
+      "last_scanned": "2026-12-20T02:28:11.971473+00:00",
       "first_verified_at": "2026-08-08T17:32:11.271729+00:00"
     },
     "org.adblockplus.browser": {
@@ -2404,84 +2458,86 @@
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:50:24.010188+00:00"
+      "last_scanned": "2026-12-20T02:23:08.584965+00:00"
     },
     "org.connectbot": {
       "package_name": "org.connectbot",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:48:11.553737+00:00"
+      "last_scanned": "2026-12-20T02:23:10.212820+00:00"
     },
     "org.edx.mobile": {
       "package_name": "org.edx.mobile",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:37:20.388749+00:00"
+      "last_scanned": "2026-12-20T02:20:51.287143+00:00"
     },
     "org.fdroid.fdroid": {
       "package_name": "org.fdroid.fdroid",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:46:51.259225+00:00"
+      "last_scanned": "2026-07-31T02:46:51.259225+00:00",
+      "last_error": "package_not_found"
     },
     "org.joinmastodon.android": {
       "package_name": "org.joinmastodon.android",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-08-03T17:58:32.981100+00:00"
+      "last_scanned": "2026-12-20T02:27:49.822498+00:00"
     },
     "org.kiwix.kiwixmobile": {
       "package_name": "org.kiwix.kiwixmobile",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:34:48.196166+00:00"
+      "last_scanned": "2026-12-20T02:20:47.849183+00:00"
     },
     "org.mozilla.firefox": {
       "package_name": "org.mozilla.firefox",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:01:21.967397+00:00"
+      "last_scanned": "2026-12-20T02:20:06.157626+00:00"
     },
     "org.mozilla.focus": {
       "package_name": "org.mozilla.focus",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:41:42.305861+00:00"
+      "last_scanned": "2026-12-20T02:23:06.628414+00:00"
     },
     "org.pocketworkstation.pckeyboard": {
       "package_name": "org.pocketworkstation.pckeyboard",
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:48:30.587952+00:00"
+      "last_scanned": "2026-07-31T02:48:30.587952+00:00",
+      "last_error": "package_not_found"
     },
     "org.telegram.messenger": {
       "package_name": "org.telegram.messenger",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:52:56.614860+00:00"
+      "last_scanned": "2026-12-20T02:19:37.252298+00:00"
     },
     "org.telegram.plus": {
       "package_name": "org.telegram.plus",
       "category": "social",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:03:15.071882+00:00"
+      "last_scanned": "2026-12-20T02:20:13.310802+00:00"
     },
     "org.thoughtcrime.securesms": {
       "package_name": "org.thoughtcrime.securesms",
       "category": "communication",
       "satellite_optimized": true,
       "status": "positive",
-      "last_scanned": "2026-07-30T22:53:00.466840+00:00",
+      "last_scanned": "2026-12-20T02:19:54.162922+00:00",
       "first_verified_at": "2026-07-30T22:53:00.466840+00:00"
     },
     "org.torproject.android": {
@@ -2489,21 +2545,22 @@
       "category": "tools",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-31T02:49:07.924513+00:00"
+      "last_scanned": "2026-07-31T02:49:07.924513+00:00",
+      "last_error": "download_failed"
     },
     "org.wikipedia": {
       "package_name": "org.wikipedia",
       "category": "productivity",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T23:39:10.208599+00:00"
+      "last_scanned": "2026-12-20T02:20:48.888634+00:00"
     },
     "us.zoom.videomeetings": {
       "package_name": "us.zoom.videomeetings",
       "category": "communication",
       "satellite_optimized": false,
       "status": "negative",
-      "last_scanned": "2026-07-30T22:53:01.366108+00:00"
+      "last_scanned": "2026-12-20T02:20:04.831489+00:00"
     }
   }
 }
