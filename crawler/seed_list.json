@@ -1488,5 +1488,10 @@
     "package_name": "com.sec.android.app.shealth",
     "source": "samsung-community",
     "category": "health"
+  },
+  {
+    "package_name": "com.cellutils.ntnrss",
+    "source": "developer",
+    "category": "news"
   }
 ]
